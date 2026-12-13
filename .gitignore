@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MVP: raw data (above GitHub 100 MB limit) and local credentials
+data/raw/
+/master_stock_data.csv
+.kaggle/
+kaggle.json
+
+# Material de apoio (livros, PDFs de terceiros e scripts descartados): nao publicar
+_aux/
